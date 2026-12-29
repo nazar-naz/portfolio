@@ -27,7 +27,7 @@
 | Analyse vectorielle | Note de l'oral de fin d'année à 5,75 | Comprendre plutôt qu'apprendre par coeur les théorèmes | Bulletin de notes |
 | Camp de terrain en sciences de l'environnement  |Semaine avant la rentrée, demandez à Mr. Lane | Essayer de prendre en compte les limites du terrain | Poster scientifique sur les expéditions de chaque jour  |
 | Levé géomatique | Exposé noté à 5.75 | Apprendre à travailler productivement en groupe afin d'user du point fort de chaque individu | Exposé sur canva |
-| Ailière au volleyball | Joueuse à Lutry | Faire en sorte que chaque touche de balle est parfaite pour assurer une offense agressive | Licence de volley en 2e ligue |
+| Ailière au volleyball | Joueuse en 2e ligue | Faire en sorte que chaque touche de balle est parfaite pour assurer une offense agressive | Licence de volley en 2e ligue |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
